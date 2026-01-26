@@ -27,3 +27,6 @@ The Store wants to create an annual sales report, so that the owner of the store
 ## Dashboard 
 
 ![KPI Dashboard](docs/images/kpi-dashboard-screenshot.png)
+
+## Final Conclusion:
+To improve the sales of the store. This demographic represents a key consumer segment, as they often make significant household and lifestyle purchases. The approach should include targeted digital marketing campaign and personalized promotions to caprutre their attention.  
